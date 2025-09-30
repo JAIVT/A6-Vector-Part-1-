@@ -1,0 +1,10 @@
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/CMakeFiles/a6.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/CMakeFiles/test_vector.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/CMakeFiles/edit_cache.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/CMakeFiles/rebuild_cache.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/_deps/catch2-build/CMakeFiles/edit_cache.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/_deps/catch2-build/CMakeFiles/rebuild_cache.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/_deps/catch2-build/src/CMakeFiles/Catch2.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/_deps/catch2-build/src/CMakeFiles/Catch2WithMain.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/_deps/catch2-build/src/CMakeFiles/edit_cache.dir
+C:/Users/jaidx/OneDrive/Desktop/ECE 3514/A6-Vector-Part-1-/build/_deps/catch2-build/src/CMakeFiles/rebuild_cache.dir
